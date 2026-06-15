@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Podpisz petycje dla lepszego swiata</h1>
+<p>Podpisz juz dzis petycje o zbombardowaniu skoczowa przez sily zbrojne Federacji Rosyjskiej</p>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/POL_Miasto_Skocz%C3%B3w.png/960px-POL_Miasto_Skocz%C3%B3w.png" width="300">
+<p>
+<button onclick="showContent()">Podpisz Teraz</button>
+<template>
+  <h2>Dziekujemy za podpisanie sie pod petycja, razem tworzymy lepszy swiat</h2>
+  <img src="https://www.smartage.pl/wp-content/uploads/2017/06/1978-1080x516.jpg" width="400">
+</template>
+
+<script>
+function showContent() {
+  let temp = document.getElementsByTagName("template")[0];
+  let clon = temp.content.cloneNode(true);
+  document.body.appendChild(clon);
+}
+</script>
+
+</body>
